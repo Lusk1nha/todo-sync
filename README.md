@@ -1,5 +1,7 @@
-# Todo Sync (Task Management Application) - UNDER CONSTRUCTION
+# Todo Sync (Task Management Application)
 [Click here to access the app (currently available only in Portuguese)](https://todo-sync-frontend.vercel.app/)
+
+> Status: personal project, evolving in spare time. Some planned features below are not implemented yet.
 
 ## 📑 Quick Links
 - [🇧🇷 Português](#-português)
@@ -130,3 +132,4 @@ O aplicativo está em constante evolução. Próximos recursos incluem:
 
 - **Integração com WhatsApp**: Permitir atualizações de tarefas via mensagens do WhatsApp.
 - **Implementação do Socket.io**: Comunicação em tempo real com suporte a WebSocket.
+
